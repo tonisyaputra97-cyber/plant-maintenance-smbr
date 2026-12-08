@@ -1,0 +1,13 @@
+
+{
+  "id": "/plant-maintenance-smbr/",
+  "name": "PLANT MAINTENANCE SITE SMBR",
+  "short_name": "PLANT SMBR",
+  "description": "Plant Maintenance dan Backlog Monitoring Site SMBR",
+  "start_url": "/plant-maintenance-smbr/",
+  "scope": "/plant-maintenance-smbr/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#ffffff",
+  "theme_color": "#f5c400"
+}

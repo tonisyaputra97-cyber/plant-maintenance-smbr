@@ -1,25 +1,12 @@
-
 {
   "id": "/plant-maintenance-smbr/",
   "name": "PLANT MAINTENANCE SITE SMBR",
   "short_name": "PLANT SMBR",
-  "description": "Plant Maintenance dan Backlog Monitoring Site SMBR",
+  "description": "Aplikasi Plant Maintenance dan Backlog Monitoring Site SMBR untuk monitoring unit, perawatan, dan riwayat perbaikan.",
   "start_url": "/plant-maintenance-smbr/",
   "scope": "/plant-maintenance-smbr/",
   "display": "standalone",
   "orientation": "landscape",
   "background_color": "#ffffff",
-  "theme_color": "#f5c400",
-  "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
-  ]
+  "theme_color": "#f5c400"
 }
